@@ -4,16 +4,16 @@ import cmath
 import numpy as np
 import sympy as sp
 
-# 1. math
+# math
 print("Math sqrt(50):", math.sqrt(50))
 print("Math cube root of 27:", math.pow(27, 1/3))
 
-# 2. numpy
+# numpy
 arr = np.array([4, 9, 16])
 print("Numpy sqrt:", np.sqrt(arr))
 print("Numpy cbrt:", np.cbrt([8, 27, 64]))
 
-# 3. sympy (Symbolic)
+# sympy (Symbolic)
 # Simplify radical
 expr1 = sp.sqrt(50)
 print("Sympy simplify sqrt(50):", expr1) # Should be 5*sqrt(2)
