@@ -1,19 +1,21 @@
+# What library use for radicals
+
 ```python
 import math
 import cmath
 import numpy as np
 import sympy as sp
 
-# 1. math
+# math
 print("Math sqrt(50):", math.sqrt(50))
 print("Math cube root of 27:", math.pow(27, 1/3))
 
-# 2. numpy
+# numpy
 arr = np.array([4, 9, 16])
 print("Numpy sqrt:", np.sqrt(arr))
 print("Numpy cbrt:", np.cbrt([8, 27, 64]))
 
-# 3. sympy (Symbolic)
+# sympy (Symbolic)
 # Simplify radical
 expr1 = sp.sqrt(50)
 print("Sympy simplify sqrt(50):", expr1) # Should be 5*sqrt(2)
@@ -53,14 +55,7 @@ import cmath
 import numpy as np
 import sympy as sp
 
-# 1. math
-print("Math sqrt(50):", math.sqrt(50))
-print("Math cube root of 27:", math.pow(27, 1/3))
-
-# 2. numpy
-arr = np.array([4, 9, 16])
-print("Numpy sqrt:", np.sqrt(arr))
-print("Numpy cbrt:", np.cbrt([8, 27, 64]))
+ 
 
 # 3. sympy (Symbolic)
 x = sp.Symbol('x')
@@ -118,7 +113,7 @@ Below are examples using four different Python libraries tailored to these speci
 
 ---
 
-### 1. The `math` Library (Built-in)
+### The `math` Library (Built-in)
 
 The standard `math` library is best for quick, **numerical evaluations** of real numbers. It provides a direct function for square roots and can handle any $n$-th root using exponentiation.
 
@@ -141,7 +136,7 @@ print(f"Fourth root of 256: {fourth_root}") # Output: 4.0
 
 ---
 
-### 2. The `cmath` Library (Built-in)
+### The `cmath` Library (Built-in)
 
 If you try to find the square root of a negative number using `math.sqrt()`, Python will throw a `ValueError`. To solve radicals that result in **complex numbers**, use the `cmath` (complex math) library.
 
@@ -156,7 +151,7 @@ print(f"Square root of -4: {complex_sqrt}")  # Output: 2j (which represents 2i)
 
 ---
 
-### 3. The `numpy` Library
+### The `numpy` Library
 
 If you need to calculate radicals across **arrays, lists, or datasets** efficiently, `numpy` is the standard choice because it performs vectorized operations.
 
@@ -180,11 +175,11 @@ print("Fourth roots:", np.power(arr, 1/4))
 
 ---
 
-### 4. The `sympy` Library (Symbolic Math)
+### The `sympy` Library (Symbolic Math)
 
 `sympy` is the most powerful library for working with radicals algebraically. Instead of providing decimal approximations, it allows you to **simplify expressions exactly** and **solve radical equations**.
 
-#### A. Exact Simplification
+#### Exact Simplification
 
 Instead of evaluating $\sqrt{50}$ as `7.071...`, `sympy` will simplify it exactly to $5\sqrt{2}$.
 
@@ -201,7 +196,7 @@ print("Exact ∛27:", expr2)  # Output: 3
 
 ```
 
-#### B. Solving Radical Equations
+#### Solving Radical Equations
 
 You can use `sympy` to find the value of $x$ in an equation containing radicals.
 
