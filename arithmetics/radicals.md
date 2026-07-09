@@ -19,7 +19,7 @@ The general form of a radical is:
 $$
 \sqrt[n]{a}
 $$
-where:
+where:/home/mg-dev/Repositories/GitHub/handbooks/mathematics/algebra/radicals/
 
 - $n$ is the **index** (the type of root),
 - $a$ is the **radicand** (the number or expression inside the radical symbol).
