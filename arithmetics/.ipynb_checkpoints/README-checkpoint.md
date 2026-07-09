@@ -1,0 +1,3 @@
+# Arithmetics
+
+* [Radicals](radicals.md)
