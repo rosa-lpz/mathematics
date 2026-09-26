@@ -15,8 +15,13 @@
 
 
 
+
+
+## Map 
+
 ```mermaid
 flowchart LR
+
 Math["Mathematics"]
 Math --> LogicAndFoundations["Logic and Foundations"]
 Math --> Algebra["Algebra"]
@@ -42,6 +47,10 @@ class PhilosophicalAspects,MathematicalLogic,SetTheory,IntegralCalculus,Differen
 class Logic1 logic
 ```
 
+
+
+## Tree diagram
+
 ```mermaid
 treeView-beta
     algebra/
@@ -51,6 +60,28 @@ treeView-beta
     README.md
 
 ```
+
+
+
+V2
+
+```mermaid
+---
+config:
+  treeView:
+    showIcons: true
+---
+treeView-beta
+    src/
+        index.js
+    package.json
+```
+
+
+
+
+
+
 
 
 
