@@ -42,7 +42,15 @@ class PhilosophicalAspects,MathematicalLogic,SetTheory,IntegralCalculus,Differen
 class Logic1 logic
 ```
 
+```mermaid
+treeView-beta
+    algebra/
+        README.md
+	calculus/
+		README.md
+    README.md
 
+```
 
 
 
