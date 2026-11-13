@@ -1,3 +1,9 @@
+# Algebra
+
+* Sequences
+* Radicals
+* Functions
+
 # References
 
 * College Algebra – Full Course with Python Code
