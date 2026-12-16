@@ -107,5 +107,6 @@ treeView-beta
 
 
 # References
+* https://www.taskade.com/blog/ai-homework-helpers
 
 * [Mathematics Subject Classification 2020 (MSC2020)](https://msc2020.org/)
