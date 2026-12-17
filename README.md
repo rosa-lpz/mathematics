@@ -110,3 +110,4 @@ treeView-beta
 * https://www.taskade.com/blog/ai-homework-helpers
 
 * [Mathematics Subject Classification 2020 (MSC2020)](https://msc2020.org/)
+* https://github.com/bvirrion/one-math-book
